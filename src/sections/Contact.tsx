@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react'
 import emailjs from '@emailjs/browser'
-import { Mail, MapPin, Send, Github, Linkedin, Youtube, Instagram } from 'lucide-react'
+import { Mail, MapPin, Send, Github, Linkedin } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
@@ -32,8 +32,6 @@ const contactInfo = [
 const socialLinks = [
   { icon: Github, href: 'https://github.com/felixmontero', label: 'GitHub' },
   { icon: Linkedin, href: 'https://www.linkedin.com/in/f%C3%A9lix-montero-595465259/', label: 'LinkedIn' },
-  { icon: Youtube, href: 'https://www.youtube.com/@FenixxQ', label: 'YouTube' },
-  { icon: Instagram, href: 'https://www.instagram.com/felix.montero_/', label: 'Instagram' },
 ]
 
 export function Contact() {

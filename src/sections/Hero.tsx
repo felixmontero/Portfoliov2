@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowDown, Github, Linkedin, Youtube, Instagram } from 'lucide-react'
+import { ArrowDown, Github, Linkedin } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { useRevealAnimation } from '@/hooks/useRevealAnimation'
 
@@ -47,8 +47,6 @@ export function Hero() {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/felixmontero', label: 'GitHub' },
     { icon: Linkedin, href: 'https://www.linkedin.com/in/f%C3%A9lix-montero-595465259/', label: 'LinkedIn' },
-    { icon: Youtube, href: 'https://www.youtube.com/@FenixxQ', label: 'YouTube' },
-    { icon: Instagram, href: 'https://www.instagram.com/felix.montero_/', label: 'Instagram' },
   ]
 
   return (
