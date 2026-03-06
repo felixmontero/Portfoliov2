@@ -1,4 +1,4 @@
-import { ArrowUp, Heart } from 'lucide-react'
+import { ArrowUp } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 const footerLinks = [
@@ -69,12 +69,9 @@ export function Footer() {
         <div className="my-8 border-t border-border/30" />
 
         {/* Copyright */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-sm text-muted-foreground">
           <p>
             © {new Date().getFullYear()} Félix Montero. Todos los derechos reservados.
-          </p>
-          <p className="flex items-center gap-1">
-            Hecho con <Heart className="w-4 h-4 text-red-500 fill-red-500 animate-pulse" /> en Mallorca
           </p>
         </div>
       </div>

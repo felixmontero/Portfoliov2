@@ -20,7 +20,7 @@ const education = [
   },
   {
     period: '2019 - 2021',
-    title: 'Segundo de Bachillerato',
+    title: 'Bachillerato',
     institution: 'San Pere',
     description: 'Modalidad de Ciencias y Tecnología.',
     icon: Award,
