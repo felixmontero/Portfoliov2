@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ExternalLink, Github, ArrowUpRight, Gamepad2, Shapes, Container } from 'lucide-react'
+import { ExternalLink, Github, ArrowUpRight, Gamepad2, Shapes, Brain } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog'
 import { useRevealAnimation } from '@/hooks/useRevealAnimation'
@@ -27,12 +27,12 @@ const projects = [
   },
   {
     id: 3,
-    title: 'Docker Guide',
-    description: 'Guía completa de instalación y configuración de Docker para proyectos desde cero.',
-    longDescription: 'Documentación detallada que explica paso a paso cómo instalar Docker en diferentes sistemas operativos y crear un proyecto completo desde cero utilizando contenedores. Incluye ejemplos prácticos, comandos útiles y mejores prácticas.',
-    icon: Container,
-    tags: ['Markdown', 'Docker', 'DevOps'],
-    repoUrl: 'https://github.com/felixmontero/docker',
+    title: 'Frozen Lake AI',
+    description: 'Implementación de algoritmos de inteligencia artificial para resolver el entorno Frozen Lake.',
+    longDescription: 'Proyecto de inteligencia artificial enfocado en resolver el entorno de Frozen Lake (Gymnasium). Se documentan y aplican diferentes enfoques de aprendizaje automático y búsqueda para encontrar la ruta óptima en un entorno congelado.',
+    icon: Brain,
+    tags: ['Python', 'IA', 'Machine Learning'],
+    repoUrl: 'https://github.com/felixmontero/PracticaIA2/blob/main/src/practica2/Entrega_FelixJavi/Informe.pdf',
     color: 'from-blue-600 to-blue-400',
   },
 ]
